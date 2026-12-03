@@ -82,16 +82,6 @@ MIDTRANS_NOTIFICATION_URL=
 
 Gunakan kredensial sandbox saat pengembangan. Untuk menerima notifikasi pembayaran, konfigurasikan URL notifikasi yang dapat dijangkau oleh Midtrans. Jangan commit file `.env` atau kredensial ke repository.
 
-## Pengujian
-
-Jalankan seluruh tes backend dengan:
-
-```powershell
-php artisan test
-```
-
-Tes menggunakan SQLite in-memory agar data pengujian terisolasi dari database aplikasi.
-
 ## Catatan bisnis
 
 - Tanggal jatuh tempo invoice awal dihitung dari titik tengah periode sewa.
